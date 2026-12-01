@@ -83,9 +83,9 @@ QQ：**498771018**
 
 开通后收入纳税明细、纳税记录去水印。
 
-| 收入纳税明细 | 税务记录 | 纳税记录 |
-|:---:|:---:|:---:|
-| ![收入纳税明细](docs/images/shot-income.png) | ![税务记录](docs/images/shot-tax.png) | <img src="docs/images/shot-najilu.png" alt="纳税记录" width="280"> |
+| 收入纳税明细 | 纳税记录 |
+|:---:|:---:|
+| ![收入纳税明细](docs/images/shot-income.png) | <img src="docs/images/shot-najilu.png" alt="纳税记录" width="520"> |
 
 | 首页 | 办&查 | 我的 |
 |:---:|:---:|:---:|
