@@ -105,6 +105,10 @@ QQ：**498771018**
 |:---:|:---:|:---:|
 | <img src="docs/images/sbdy-gd.png" alt="广东社会保险个人参保证明" width="280"> | <img src="docs/images/sbdy-bj.png" alt="北京社会保险个人权益记录" width="280"> | <img src="docs/images/sbdy-zj.png" alt="浙江参保证明" width="280"> |
 
+离职证明生成效果（演示样例，开通后去水印）：
+
+<img src="docs/images/shot-lizhi.png" alt="离职证明演示样例" width="420">
+
 ---
 
 ## 下载安装
