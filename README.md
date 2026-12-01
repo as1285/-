@@ -79,6 +79,10 @@ QQ：**498771018**
 
 ## 页面预览
 
+### 个税
+
+开通后收入纳税明细、纳税记录去水印。
+
 | 收入纳税明细 | 税务记录 | 纳税记录 |
 |:---:|:---:|:---:|
 | ![收入纳税明细](docs/images/shot-income.png) | ![税务记录](docs/images/shot-tax.png) | <img src="docs/images/shot-najilu.png" alt="纳税记录" width="280"> |
@@ -86,6 +90,20 @@ QQ：**498771018**
 | 首页 | 办&查 | 我的 |
 |:---:|:---:|:---:|
 | ![首页](docs/images/shot-home.png) | ![办&查](docs/images/shot-bancha.png) | ![我的](docs/images/shot-mine.png) |
+
+### 付费功能
+
+社保、完税二维码、离在职证明可先生成（带演示水印），单买或大满贯后去水印。
+
+| 社保参保证明 | 完税二维码 | 离职 / 在职证明 |
+|:---:|:---:|:---:|
+| ![社保参保证明](docs/images/shot-sbdy.jpg) | ![完税二维码](docs/images/shot-taxqr.jpg) | ![离职 / 在职证明](docs/images/shot-cert.jpg) |
+
+社保多省市生成效果（演示样例）：
+
+| 广东 | 北京 | 浙江 |
+|:---:|:---:|:---:|
+| <img src="docs/images/sbdy-gd.png" alt="广东社会保险个人参保证明" width="280"> | <img src="docs/images/sbdy-bj.png" alt="北京社会保险个人权益记录" width="280"> | <img src="docs/images/sbdy-zj.png" alt="浙江参保证明" width="280"> |
 
 ---
 
